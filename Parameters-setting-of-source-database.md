@@ -2,7 +2,8 @@
 Self-managed MySQL Parameters setting:
 1. To enable binary logging;
 2. Set below parameters (for CDC):
- 
+![Parameter Setting](https://imgur.com/mqBto2x)
+
 3. If the database engine is NDB, then to set parameters (for CDC):
  
 
